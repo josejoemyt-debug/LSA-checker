@@ -1,0 +1,1257 @@
+[
+  {
+    "id": "2026-12-12T07-28-48-650Z",
+    "time": "2026-12-12T07:28:48.650Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48946983897",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23595,
+        "error": "",
+        "formView": "runs/2026-12-12T07-28-48-650Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-12T07-28-48-650Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23719,
+        "error": "",
+        "formView": "runs/2026-12-12T07-28-48-650Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-12T07-28-48-650Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23625,
+        "error": "",
+        "formView": "runs/2026-12-12T07-28-48-650Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-12T07-28-48-650Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12T01-28-26-160Z",
+    "time": "2026-12-12T01:28:26.160Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48912802651",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23559,
+        "error": "",
+        "formView": "runs/2026-12-12T01-28-26-160Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-12T01-28-26-160Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23651,
+        "error": "",
+        "formView": "runs/2026-12-12T01-28-26-160Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-12T01-28-26-160Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23536,
+        "error": "",
+        "formView": "runs/2026-12-12T01-28-26-160Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-12T01-28-26-160Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11T19-17-11-795Z",
+    "time": "2026-12-11T19:17:11.795Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48856237186",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 16925,
+        "error": "",
+        "formView": "runs/2026-12-11T19-17-11-795Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-11T19-17-11-795Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23690,
+        "error": "",
+        "formView": "runs/2026-12-11T19-17-11-795Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-11T19-17-11-795Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23859,
+        "error": "",
+        "formView": "runs/2026-12-11T19-17-11-795Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-11T19-17-11-795Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11T13-31-25-064Z",
+    "time": "2026-12-11T13:31:25.064Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48792533495",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 17019,
+        "error": "",
+        "formView": "runs/2026-12-11T13-31-25-064Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-11T13-31-25-064Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23862,
+        "error": "",
+        "formView": "runs/2026-12-11T13-31-25-064Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-11T13-31-25-064Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23611,
+        "error": "",
+        "formView": "runs/2026-12-11T13-31-25-064Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-11T13-31-25-064Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11T07-45-16-703Z",
+    "time": "2026-12-11T07:45:16.703Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48738690498",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 16397,
+        "error": "",
+        "formView": "runs/2026-12-11T07-45-16-703Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-11T07-45-16-703Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 24299,
+        "error": "",
+        "formView": "runs/2026-12-11T07-45-16-703Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-11T07-45-16-703Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23673,
+        "error": "",
+        "formView": "runs/2026-12-11T07-45-16-703Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-11T07-45-16-703Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11T01-30-34-713Z",
+    "time": "2026-12-11T01:30:34.713Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48690461337",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23648,
+        "error": "",
+        "formView": "runs/2026-12-11T01-30-34-713Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-11T01-30-34-713Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23894,
+        "error": "",
+        "formView": "runs/2026-12-11T01-30-34-713Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-11T01-30-34-713Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23619,
+        "error": "",
+        "formView": "runs/2026-12-11T01-30-34-713Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-11T01-30-34-713Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10T19-21-15-779Z",
+    "time": "2026-12-10T19:21:15.779Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48626751662",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 16686,
+        "error": "",
+        "formView": "runs/2026-12-10T19-21-15-779Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-10T19-21-15-779Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23838,
+        "error": "",
+        "formView": "runs/2026-12-10T19-21-15-779Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-10T19-21-15-779Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23605,
+        "error": "",
+        "formView": "runs/2026-12-10T19-21-15-779Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-10T19-21-15-779Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10T13-43-53-578Z",
+    "time": "2026-12-10T13:43:53.578Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48559059079",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23535,
+        "error": "",
+        "formView": "runs/2026-12-10T13-43-53-578Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-10T13-43-53-578Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23677,
+        "error": "",
+        "formView": "runs/2026-12-10T13-43-53-578Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-10T13-43-53-578Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23518,
+        "error": "",
+        "formView": "runs/2026-12-10T13-43-53-578Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-10T13-43-53-578Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10T13-09-17-349Z",
+    "time": "2026-12-10T13:09:17.349Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48552805423",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 16651,
+        "error": "",
+        "formView": "runs/2026-12-10T13-09-17-349Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-10T13-09-17-349Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23787,
+        "error": "",
+        "formView": "runs/2026-12-10T13-09-17-349Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-10T13-09-17-349Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23593,
+        "error": "",
+        "formView": "runs/2026-12-10T13-09-17-349Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-10T13-09-17-349Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10T07-53-36-110Z",
+    "time": "2026-12-10T07:53:36.110Z",
+    "status": "error",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48499550718",
+    "sites": []
+  },
+  {
+    "id": "2026-12-10T01-33-49-420Z",
+    "time": "2026-12-10T01:33:49.420Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48449203016",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23349,
+        "error": "",
+        "formView": "runs/2026-12-10T01-33-49-420Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-10T01-33-49-420Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23567,
+        "error": "",
+        "formView": "runs/2026-12-10T01-33-49-420Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-10T01-33-49-420Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23354,
+        "error": "",
+        "formView": "runs/2026-12-10T01-33-49-420Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-10T01-33-49-420Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09T18-58-58-592Z",
+    "time": "2026-12-09T18:58:58.592Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48380030369",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 16845,
+        "error": "",
+        "formView": "runs/2026-12-09T18-58-58-592Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-09T18-58-58-592Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 24674,
+        "error": "",
+        "formView": "runs/2026-12-09T18-58-58-592Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-09T18-58-58-592Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 24182,
+        "error": "",
+        "formView": "runs/2026-12-09T18-58-58-592Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-09T18-58-58-592Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09T13-31-14-445Z",
+    "time": "2026-12-09T13:31:14.445Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48312875645",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23379,
+        "error": "",
+        "formView": "runs/2026-12-09T13-31-14-445Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-09T13-31-14-445Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23576,
+        "error": "",
+        "formView": "runs/2026-12-09T13-31-14-445Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-09T13-31-14-445Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23563,
+        "error": "",
+        "formView": "runs/2026-12-09T13-31-14-445Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-09T13-31-14-445Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09T07-45-04-198Z",
+    "time": "2026-12-09T07:45:04.198Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48254402072",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23453,
+        "error": "",
+        "formView": "runs/2026-12-09T07-45-04-198Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-09T07-45-04-198Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23663,
+        "error": "",
+        "formView": "runs/2026-12-09T07-45-04-198Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-09T07-45-04-198Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23494,
+        "error": "",
+        "formView": "runs/2026-12-09T07-45-04-198Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-09T07-45-04-198Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09T01-16-45-036Z",
+    "time": "2026-12-09T01:16:45.036Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48203210642",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 15771,
+        "error": "",
+        "formView": "runs/2026-12-09T01-16-45-036Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-09T01-16-45-036Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 24318,
+        "error": "",
+        "formView": "runs/2026-12-09T01-16-45-036Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-09T01-16-45-036Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23564,
+        "error": "",
+        "formView": "runs/2026-12-09T01-16-45-036Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-09T01-16-45-036Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08T18-59-27-329Z",
+    "time": "2026-12-08T18:59:27.329Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48136398942",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23417,
+        "error": "",
+        "formView": "runs/2026-12-08T18-59-27-329Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-08T18-59-27-329Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23785,
+        "error": "",
+        "formView": "runs/2026-12-08T18-59-27-329Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-08T18-59-27-329Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23495,
+        "error": "",
+        "formView": "runs/2026-12-08T18-59-27-329Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-08T18-59-27-329Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08T13-15-39-275Z",
+    "time": "2026-12-08T13:15:39.275Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48067877365",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23392,
+        "error": "",
+        "formView": "runs/2026-12-08T13-15-39-275Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-08T13-15-39-275Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23662,
+        "error": "",
+        "formView": "runs/2026-12-08T13-15-39-275Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-08T13-15-39-275Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23510,
+        "error": "",
+        "formView": "runs/2026-12-08T13-15-39-275Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-08T13-15-39-275Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08T07-16-00-000Z",
+    "time": "2026-12-08T07:16:00.000Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/48008777823",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23353,
+        "error": "",
+        "formView": "runs/2026-12-08T07-16-00-000Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-08T07-16-00-000Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23625,
+        "error": "",
+        "formView": "runs/2026-12-08T07-16-00-000Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-08T07-16-00-000Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23482,
+        "error": "",
+        "formView": "runs/2026-12-08T07-16-00-000Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-08T07-16-00-000Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08T01-07-55-111Z",
+    "time": "2026-12-08T01:07:55.111Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47959649918",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 15673,
+        "error": "",
+        "formView": "runs/2026-12-08T01-07-55-111Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-08T01-07-55-111Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23712,
+        "error": "",
+        "formView": "runs/2026-12-08T01-07-55-111Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-08T01-07-55-111Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23529,
+        "error": "",
+        "formView": "runs/2026-12-08T01-07-55-111Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-08T01-07-55-111Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07T19-06-58-224Z",
+    "time": "2026-12-07T19:06:58.224Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47898155891",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23485,
+        "error": "",
+        "formView": "runs/2026-12-07T19-06-58-224Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-07T19-06-58-224Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23688,
+        "error": "",
+        "formView": "runs/2026-12-07T19-06-58-224Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-07T19-06-58-224Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23457,
+        "error": "",
+        "formView": "runs/2026-12-07T19-06-58-224Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-07T19-06-58-224Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07T13-13-47-739Z",
+    "time": "2026-12-07T13:13:47.739Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47827958430",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23448,
+        "error": "",
+        "formView": "runs/2026-12-07T13-13-47-739Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-07T13-13-47-739Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23688,
+        "error": "",
+        "formView": "runs/2026-12-07T13-13-47-739Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-07T13-13-47-739Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 24773,
+        "error": "",
+        "formView": "runs/2026-12-07T13-13-47-739Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-07T13-13-47-739Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07T07-35-26-236Z",
+    "time": "2026-12-07T07:35:26.236Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47772739484",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23340,
+        "error": "",
+        "formView": "runs/2026-12-07T07-35-26-236Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-07T07-35-26-236Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23569,
+        "error": "",
+        "formView": "runs/2026-12-07T07-35-26-236Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-07T07-35-26-236Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 24110,
+        "error": "",
+        "formView": "runs/2026-12-07T07-35-26-236Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-07T07-35-26-236Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07T01-05-30-742Z",
+    "time": "2026-12-07T01:05:30.742Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47726511105",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 15752,
+        "error": "",
+        "formView": "runs/2026-12-07T01-05-30-742Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-07T01-05-30-742Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23839,
+        "error": "",
+        "formView": "runs/2026-12-07T01-05-30-742Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-07T01-05-30-742Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23648,
+        "error": "",
+        "formView": "runs/2026-12-07T01-05-30-742Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-07T01-05-30-742Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06T18-49-26-019Z",
+    "time": "2026-12-06T18:49:26.019Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47687375970",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23356,
+        "error": "",
+        "formView": "runs/2026-12-06T18-49-26-019Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-06T18-49-26-019Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23598,
+        "error": "",
+        "formView": "runs/2026-12-06T18-49-26-019Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-06T18-49-26-019Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23486,
+        "error": "",
+        "formView": "runs/2026-12-06T18-49-26-019Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-06T18-49-26-019Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06T12-57-07-898Z",
+    "time": "2026-12-06T12:57:07.898Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47651949882",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23518,
+        "error": "",
+        "formView": "runs/2026-12-06T12-57-07-898Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-06T12-57-07-898Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23709,
+        "error": "",
+        "formView": "runs/2026-12-06T12-57-07-898Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-06T12-57-07-898Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 24163,
+        "error": "",
+        "formView": "runs/2026-12-06T12-57-07-898Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-06T12-57-07-898Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06T07-06-10-465Z",
+    "time": "2026-12-06T07:06:10.465Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47621028168",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23330,
+        "error": "",
+        "formView": "runs/2026-12-06T07-06-10-465Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-06T07-06-10-465Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23633,
+        "error": "",
+        "formView": "runs/2026-12-06T07-06-10-465Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-06T07-06-10-465Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 24109,
+        "error": "",
+        "formView": "runs/2026-12-06T07-06-10-465Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-06T07-06-10-465Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06T01-02-00-259Z",
+    "time": "2026-12-06T01:02:00.259Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47590774966",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23470,
+        "error": "",
+        "formView": "runs/2026-12-06T01-02-00-259Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-06T01-02-00-259Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23639,
+        "error": "",
+        "formView": "runs/2026-12-06T01-02-00-259Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-06T01-02-00-259Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23444,
+        "error": "",
+        "formView": "runs/2026-12-06T01-02-00-259Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-06T01-02-00-259Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05T18-50-50-182Z",
+    "time": "2026-12-05T18:50:50.182Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47555953167",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 16778,
+        "error": "",
+        "formView": "runs/2026-12-05T18-50-50-182Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-05T18-50-50-182Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 16566,
+        "error": "",
+        "formView": "runs/2026-12-05T18-50-50-182Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-05T18-50-50-182Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23824,
+        "error": "",
+        "formView": "runs/2026-12-05T18-50-50-182Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-05T18-50-50-182Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05T12-59-09-650Z",
+    "time": "2026-12-05T12:59:09.650Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47522362206",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23590,
+        "error": "",
+        "formView": "runs/2026-12-05T12-59-09-650Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-05T12-59-09-650Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23746,
+        "error": "",
+        "formView": "runs/2026-12-05T12-59-09-650Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-05T12-59-09-650Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 24361,
+        "error": "",
+        "formView": "runs/2026-12-05T12-59-09-650Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-05T12-59-09-650Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05T07-07-15-926Z",
+    "time": "2026-12-05T07:07:15.926Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47492254694",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 15786,
+        "error": "",
+        "formView": "runs/2026-12-05T07-07-15-926Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-05T07-07-15-926Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23604,
+        "error": "",
+        "formView": "runs/2026-12-05T07-07-15-926Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-05T07-07-15-926Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23480,
+        "error": "",
+        "formView": "runs/2026-12-05T07-07-15-926Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-05T07-07-15-926Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05T01-19-02-138Z",
+    "time": "2026-12-05T01:19:02.138Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47460337898",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23405,
+        "error": "",
+        "formView": "runs/2026-12-05T01-19-02-138Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-05T01-19-02-138Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23656,
+        "error": "",
+        "formView": "runs/2026-12-05T01-19-02-138Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-05T01-19-02-138Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23470,
+        "error": "",
+        "formView": "runs/2026-12-05T01-19-02-138Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-05T01-19-02-138Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04T19-03-20-405Z",
+    "time": "2026-12-04T19:03:20.405Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47403934037",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 17951,
+        "error": "",
+        "formView": "runs/2026-12-04T19-03-20-405Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-04T19-03-20-405Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 16480,
+        "error": "",
+        "formView": "runs/2026-12-04T19-03-20-405Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-04T19-03-20-405Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23822,
+        "error": "",
+        "formView": "runs/2026-12-04T19-03-20-405Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-04T19-03-20-405Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04T13-18-44-015Z",
+    "time": "2026-12-04T13:18:44.015Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47342197447",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23546,
+        "error": "",
+        "formView": "runs/2026-12-04T13-18-44-015Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-04T13-18-44-015Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23756,
+        "error": "",
+        "formView": "runs/2026-12-04T13-18-44-015Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-04T13-18-44-015Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23524,
+        "error": "",
+        "formView": "runs/2026-12-04T13-18-44-015Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-04T13-18-44-015Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04T07-15-53-937Z",
+    "time": "2026-12-04T07:15:53.937Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47287557104",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 16407,
+        "error": "",
+        "formView": "runs/2026-12-04T07-15-53-937Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-04T07-15-53-937Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23785,
+        "error": "",
+        "formView": "runs/2026-12-04T07-15-53-937Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-04T07-15-53-937Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23663,
+        "error": "",
+        "formView": "runs/2026-12-04T07-15-53-937Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-04T07-15-53-937Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04T02-11-08-409Z",
+    "time": "2026-12-04T02:11:08.409Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47249374044",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23547,
+        "error": "",
+        "formView": "runs/2026-12-04T02-11-08-409Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-04T02-11-08-409Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23702,
+        "error": "",
+        "formView": "runs/2026-12-04T02-11-08-409Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-04T02-11-08-409Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23522,
+        "error": "",
+        "formView": "runs/2026-12-04T02-11-08-409Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-04T02-11-08-409Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03T19-54-45-124Z",
+    "time": "2026-12-03T19:54:45.124Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47189842550",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23667,
+        "error": "",
+        "formView": "runs/2026-12-03T19-54-45-124Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-03T19-54-45-124Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23775,
+        "error": "",
+        "formView": "runs/2026-12-03T19-54-45-124Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-03T19-54-45-124Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23595,
+        "error": "",
+        "formView": "runs/2026-12-03T19-54-45-124Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-03T19-54-45-124Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03T14-07-46-570Z",
+    "time": "2026-12-03T14:07:46.570Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47122746964",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23647,
+        "error": "",
+        "formView": "runs/2026-12-03T14-07-46-570Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-03T14-07-46-570Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23922,
+        "error": "",
+        "formView": "runs/2026-12-03T14-07-46-570Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-03T14-07-46-570Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 24544,
+        "error": "",
+        "formView": "runs/2026-12-03T14-07-46-570Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-03T14-07-46-570Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03T08-25-28-014Z",
+    "time": "2026-12-03T08:25:28.014Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47066122972",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23405,
+        "error": "",
+        "formView": "runs/2026-12-03T08-25-28-014Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-03T08-25-28-014Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23626,
+        "error": "",
+        "formView": "runs/2026-12-03T08-25-28-014Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-03T08-25-28-014Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23470,
+        "error": "",
+        "formView": "runs/2026-12-03T08-25-28-014Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-03T08-25-28-014Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03T02-13-50-134Z",
+    "time": "2026-12-03T02:13:50.134Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/47017750967",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23450,
+        "error": "",
+        "formView": "runs/2026-12-03T02-13-50-134Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-03T02-13-50-134Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23790,
+        "error": "",
+        "formView": "runs/2026-12-03T02-13-50-134Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-03T02-13-50-134Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23504,
+        "error": "",
+        "formView": "runs/2026-12-03T02-13-50-134Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-03T02-13-50-134Z/novare-academy-contact.png"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02T19-55-38-095Z",
+    "time": "2026-12-02T19:55:38.095Z",
+    "status": "passed",
+    "url": "https://github.com/josejoemyt-debug/LSA-checker/actions/runs/46957176912",
+    "sites": [
+      {
+        "name": "Little Scholars LKN",
+        "ok": true,
+        "durationMs": 23587,
+        "error": "",
+        "formView": "runs/2026-12-02T19-55-38-095Z/little-scholars-lkn-form-view.png",
+        "fullPage": "runs/2026-12-02T19-55-38-095Z/little-scholars-lkn-contact.png"
+      },
+      {
+        "name": "LSA Kannapolis",
+        "ok": true,
+        "durationMs": 23770,
+        "error": "",
+        "formView": "runs/2026-12-02T19-55-38-095Z/lsa-kannapolis-form-view.png",
+        "fullPage": "runs/2026-12-02T19-55-38-095Z/lsa-kannapolis-contact.png"
+      },
+      {
+        "name": "Novare Academy",
+        "ok": true,
+        "durationMs": 23729,
+        "error": "",
+        "formView": "runs/2026-12-02T19-55-38-095Z/novare-academy-form-view.png",
+        "fullPage": "runs/2026-12-02T19-55-38-095Z/novare-academy-contact.png"
+      }
+    ]
+  }
+]
